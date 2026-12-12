@@ -1,4 +1,4 @@
-# job_tracker
+
 # Job Application Tracker
 
 ## Description
