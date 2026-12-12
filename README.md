@@ -60,6 +60,6 @@ The initial code was generated with Claude (AI assistant).
 ### Planned Code0 tasks
 | Task | Purpose | How it will be verified | Status |
 |---|---|---|---|
-| Explain the API routes | Understand each endpoint | Compare with the code | Not done yet |
-| Add a test for long notes | Improve validation testing | Run `npm test` | Not done yet |
-| Debug the MongoDB connection error | Fix ECONNREFUSED | Start the backend | Not done yet |
+| Explain the API routes | Understand each endpoint | Compare with the code | Done |
+| Add a test for long notes | Improve validation testing | Run `npm test` | Done |
+| Debug the MongoDB connection error | Fix ECONNREFUSED | Start the backend | Done |
