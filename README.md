@@ -1,4 +1,3 @@
-
 # Job Application Tracker
 
 ## Description
@@ -50,21 +49,17 @@ Set `MONGO_URI` in `server/.env`.
 Run `npm test` inside `server`. The tests cover model validation.
 
 ## Known limitations
+- Not yet tested end to end with a live database
 - No user login, so everyone shares one list
 - No pagination
 - No automated API or UI tests
 
-## Screenshots / demo
-[Add screenshots or a video link]
-
 ## AI development experience
 The initial code was generated with Claude (AI assistant).
 
-[Describe how you used Code0]
-
-### Tasks completed with Code0
-| Task | How Code0 helped | What I verified | Outcome |
+### Planned Code0 tasks
+| Task | Purpose | How it will be verified | Status |
 |---|---|---|---|
-| [Task 1] | | | |
-| [Task 2] | | | |
-| [Task 3] | | | |
+| Explain the API routes | Understand each endpoint | Compare with the code | Not done yet |
+| Add a test for long notes | Improve validation testing | Run `npm test` | Not done yet |
+| Debug the MongoDB connection error | Fix ECONNREFUSED | Start the backend | Not done yet |
